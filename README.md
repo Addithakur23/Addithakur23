@@ -1,4 +1,4 @@
-# Hi, I'm Aditya Pundhir 👋
+# Hi, I'm Aditya 👋
 
 Final-year B.Tech Computer Science student from Delhi, India, and an aspiring full-stack developer. I build and deploy MERN stack and Next.js web applications, and I enjoy debugging problems from the UI all the way to the database.
 
@@ -30,7 +30,7 @@ Full-stack app to store, view, edit, and delete saved password entries, with a R
 
 ## 📫 Connect with me
 
-- LinkedIn: [addi-thakur-105351321](https://www.linkedin.com/in/aditya-105351321)
+- LinkedIn: [aditya-105351321](https://www.linkedin.com/in/aditya-105351321)
 - Email: [pundhiraditya428@gmail.com](mailto:pundhiraditya428@gmail.com)
 <!---
 Addithakur23/Addithakur23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
