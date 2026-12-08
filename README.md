@@ -30,7 +30,7 @@ Full-stack app to store, view, edit, and delete saved password entries, with a R
 
 ## 📫 Connect with me
 
-- LinkedIn: [addi-thakur-105351321](https://www.linkedin.com/in/addi-thakur-105351321)
+- LinkedIn: [addi-thakur-105351321](https://www.linkedin.com/in/aditya-105351321)
 - Email: [pundhiraditya428@gmail.com](mailto:pundhiraditya428@gmail.com)
 <!---
 Addithakur23/Addithakur23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
